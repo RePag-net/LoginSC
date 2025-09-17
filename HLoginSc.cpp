@@ -26,3 +26,8 @@ SOFTWARE.
 ******************************************************************************/
 #include "HLoginSc.h"
 
+#pragma comment(lib, "CompSys")
+#pragma comment(lib, "ADT")
+#pragma comment(lib, "ProtocolClient")
+#pragma comment(lib, "ProtocolServer")
+
