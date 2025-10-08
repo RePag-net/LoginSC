@@ -161,7 +161,6 @@ void __vectorcall frAufgabeIntern(COProtokollServer* pRePagServer, USHORT& usAuf
 		case CS_DBSYNCHRON             : vLoginServer->DBSynchron(pRePagServer); break;
 		case CS_DBSTARTOPTIMIERUNG     : vLoginServer->DBStartOptimierung(pRePagServer); break;
 		case CS_DBAUSGLEICHEN          : vLoginServer->DBAusgleichen(pRePagServer); break;
-		case CS_DBENCRYPTINITAL				 : vLoginServer->DBEncryptInital(pRePagServer); break;
 		case CS_CORECONNECT						 : vLoginServer->CoreConnect(pRePagServer); break;
 
 		default : asEintrag = "Unbekannte interne Aufgabe von "; ZeroMem(c46IPBuffer, 46);
